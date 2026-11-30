@@ -1,0 +1,128 @@
+Exploracion del sistema - PowerShell
+
+=== /etc ===
+/etc guarda la configuracion del sistema en texto plano.
+
+Name              Length LastWriteTime
+----              ------ -------------
+alternatives             08/27/2026 10:13:19
+apparmor                 08/27/2026 10:12:49
+apparmor.d               08/27/2026 10:13:08
+apport                   08/27/2026 10:13:18
+apt                      08/27/2026 10:13:45
+bash_completion.d        11/30/2026 13:21:59
+binfmt.d                 04/15/2026 14:32:53
+byobu                    08/27/2026 10:12:56
+ca-certificates          08/27/2026 10:11:07
+chrony                   08/27/2026 10:11:27
+
+
+--------------------------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+
+Name    Length LastWriteTime
+----    ------ -------------
+backups        04/20/2026 04:46:31
+cache          11/30/2026 13:11:46
+crash          08/27/2026 10:13:18
+lib            08/27/2026 10:13:44
+local          04/20/2026 04:46:31
+lock           08/27/2026 10:10:47
+log            11/30/2026 13:20:38
+mail           08/27/2026 10:10:47
+opt            08/27/2026 10:10:47
+run            08/27/2026 10:10:47
+
+
+--------------------------------------------------
+
+=== /home ===
+/home contiene un subdirectorio por usuario.
+
+Name   Length LastWriteTime
+----   ------ -------------
+lenovo        11/30/2026 17:11:58
+
+
+--------------------------------------------------
+
+=== /bin ===
+/bin contiene los programas esenciales del sistema.
+
+Name               Length LastWriteTime
+----               ------ -------------
+X11                       02/27/2026 14:18:59
+[                  28     03/30/2026 12:50:24
+aa-enabled         14720  07/13/2026 13:43:46
+aa-exec            14720  07/13/2026 13:43:46
+aa-features-abi    14720  07/13/2026 13:43:46
+add-apt-repository 25004  09/22/2026 04:06:01
+addr2line          26     03/14/2026 21:33:01
+apport-bug         2322   07/02/2026 16:13:35
+apport-cli         13936  07/03/2026 07:16:07
+apport-collect     10     07/03/2026 07:16:07
+
+
+--------------------------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se borran al reiniciar.
+
+Name                                                                           Length LastWriteTime
+----                                                                           ------ -------------
+snap-private-tmp                                                                      11/30/2026 13:20:37
+systemd-private-b4fb49bf1b8f41dfbd602376a9fb9c59-chrony.service-0tOjmq                11/30/2026 13:20:37
+systemd-private-b4fb49bf1b8f41dfbd602376a9fb9c59-polkit.service-LnBdIH                11/30/2026 13:21:28
+systemd-private-b4fb49bf1b8f41dfbd602376a9fb9c59-systemd-logind.service-LRo39C        11/30/2026 13:20:37
+clr-debug-pipe-7419-1418560-in                                                 0      11/30/2026 17:16:59
+clr-debug-pipe-7419-1418560-out                                                0      11/30/2026 17:16:59
+CoreFxPipe_PSHost.DD811023.7419.None.pwsh                                      0      11/30/2026 17:17:00
+dotnet-diagnostic-7419-1418560-socket                                          0      11/30/2026 17:16:59
+
+
+--------------------------------------------------
+
+=== /proc ===
+/proc es virtual: el kernel genera su contenido al leerlo.
+
+Name Length LastWriteTime
+---- ------ -------------
+1           11/30/2026 13:20:36
+109         11/30/2026 13:20:37
+110         11/30/2026 13:20:37
+117         11/30/2026 13:26:02
+144         11/30/2026 13:20:37
+148         11/30/2026 17:15:02
+177         11/30/2026 17:15:02
+190         11/30/2026 17:15:02
+2           11/30/2026 17:15:02
+209         11/30/2026 17:15:02
+
+
+--------------------------------------------------
+
+=== Descubrimiento ===
+Cmdlets con el sustantivo Item:
+[31;1mGet-Command: [0m/home/lenovo/terminal-lab/semana10/explorar-sistema.ps1:48
+[36;1mLine |[0m
+[36;1m[36;1m  48 | [0m [36;1mGet-Command -Noun Item -CommandType Cmdlet[0m |
+[36;1m     | [31;1m ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[36;1m[31;1m[31;1m[36;1m     | [31;1mParameter set cannot be resolved using the specified named parameters. One or more parameters[0m
+[36;1m[31;1m[31;1m[36;1m[31;1m[36;1m     | [31;1missued cannot be used together or an insufficient number of parameters were provided.[0m
+[36;1m[31;1m[31;1m[36;1m[31;1m[36;1m[31;1m[0m
+Sintesis de la ayuda de Get-ChildItem:
+
+Name     : Get-ChildItem
+Synopsis : 
+           Get-ChildItem [[-Path] <string[]>] [[-Filter] <string>] [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+           Get-ChildItem [[-Filter] <string>] -LiteralPath <string[]> [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+
+
+Cantidad de elementos en /etc:
+170
+
+Exploracion completada.
