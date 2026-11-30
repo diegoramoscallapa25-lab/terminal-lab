@@ -43,7 +43,7 @@ run            08/27/2026 10:10:47
 
 Name   Length LastWriteTime
 ----   ------ -------------
-lenovo        11/30/2026 17:11:58
+lenovo        11/30/2026 17:17:40
 
 
 --------------------------------------------------
@@ -76,10 +76,10 @@ snap-private-tmp                                                                
 systemd-private-b4fb49bf1b8f41dfbd602376a9fb9c59-chrony.service-0tOjmq                11/30/2026 13:20:37
 systemd-private-b4fb49bf1b8f41dfbd602376a9fb9c59-polkit.service-LnBdIH                11/30/2026 13:21:28
 systemd-private-b4fb49bf1b8f41dfbd602376a9fb9c59-systemd-logind.service-LRo39C        11/30/2026 13:20:37
-clr-debug-pipe-7419-1418560-in                                                 0      11/30/2026 17:16:59
-clr-debug-pipe-7419-1418560-out                                                0      11/30/2026 17:16:59
-CoreFxPipe_PSHost.DD811023.7419.None.pwsh                                      0      11/30/2026 17:17:00
-dotnet-diagnostic-7419-1418560-socket                                          0      11/30/2026 17:16:59
+clr-debug-pipe-7568-1445256-in                                                 0      11/30/2026 17:21:26
+clr-debug-pipe-7568-1445256-out                                                0      11/30/2026 17:21:26
+CoreFxPipe_PSHost.DD8110C2.7568.None.pwsh                                      0      11/30/2026 17:21:27
+dotnet-diagnostic-7568-1445256-socket                                          0      11/30/2026 17:21:26
 
 
 --------------------------------------------------
@@ -105,13 +105,20 @@ Name Length LastWriteTime
 
 === Descubrimiento ===
 Cmdlets con el sustantivo Item:
-[31;1mGet-Command: [0m/home/lenovo/terminal-lab/semana10/explorar-sistema.ps1:48
-[36;1mLine |[0m
-[36;1m[36;1m  48 | [0m [36;1mGet-Command -Noun Item -CommandType Cmdlet[0m |
-[36;1m     | [31;1m ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
-[36;1m[31;1m[31;1m[36;1m     | [31;1mParameter set cannot be resolved using the specified named parameters. One or more parameters[0m
-[36;1m[31;1m[31;1m[36;1m[31;1m[36;1m     | [31;1missued cannot be used together or an insufficient number of parameters were provided.[0m
-[36;1m[31;1m[31;1m[36;1m[31;1m[36;1m[31;1m[0m
+
+Name        Source
+----        ------
+Clear-Item  Microsoft.PowerShell.Management
+Copy-Item   Microsoft.PowerShell.Management
+Get-Item    Microsoft.PowerShell.Management
+Invoke-Item Microsoft.PowerShell.Management
+Move-Item   Microsoft.PowerShell.Management
+New-Item    Microsoft.PowerShell.Management
+Remove-Item Microsoft.PowerShell.Management
+Rename-Item Microsoft.PowerShell.Management
+Set-Item    Microsoft.PowerShell.Management
+
+
 Sintesis de la ayuda de Get-ChildItem:
 
 Name     : Get-ChildItem
