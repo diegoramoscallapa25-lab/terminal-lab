@@ -1,0 +1,88 @@
+=== /etc ===
+/etc guarda archivos de configuracion del sistema en texto plano.
+total 800
+drwxr-xr-x 2 root root       4096 Aug 27 10:13 PackageKit
+drwxr-xr-x 7 root root       4096 Aug 27 10:12 X11
+-rw-r--r-- 1 root root       4027 Nov  4  2025 adduser.conf
+drwxr-xr-x 2 root root       4096 Aug 27 10:13 alternatives
+drwxr-xr-x 2 root root       4096 Aug 27 10:12 apparmor
+drwxr-xr-x 9 root root       4096 Aug 27 10:13 apparmor.d
+drwxr-xr-x 3 root root       4096 Aug 27 10:13 apport
+drwxr-xr-x 8 root root       4096 Aug 27 10:13 apt
+-rw-r--r-- 1 root root       2553 Feb 13  2026 bash.bashrc
+-rw-r--r-- 1 root root         45 Sep 28  2025 bash_completion
+drwxr-xr-x 2 root root       4096 Nov 30 13:21 bash_completion.d
+-rw-r--r-- 1 root root        367 Mar 10  2026 bindresvport.blacklist
+drwxr-xr-x 2 root root       4096 Apr 15  2026 binfmt.d
+drwxr-xr-x 2 root root       4096 Aug 27 10:12 byobu
+drwxr-xr-x 3 root root       4096 Aug 27 10:11 ca-certificates
+-rw-r--r-- 1 root root       6274 Aug 27 10:12 ca-certificates.conf
+-rw-r--r-- 1 root root       6174 Aug 27 10:11 ca-certificates.conf.dpkg-old
+drwxr-xr-x 4 root root       4096 Aug 27 10:11 chrony
+drwxr-xr-x 5 root root       4096 Nov 30 13:07 cloud
+------------------------------------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+total 44K
+drwxr-xr-x  2 root root   4.0K Apr 20  2026 backups
+drwxr-xr-x 13 root root   4.0K Nov 30 13:11 cache
+drwxrwxrwt  2 root root   4.0K Aug 27 10:13 crash
+drwxr-xr-x 31 root root   4.0K Aug 27 10:13 lib
+drwxr-xr-x  2 root root   4.0K Apr 20  2026 local
+lrwxrwxrwx  1 root root      9 Aug 27 10:10 lock -> /run/lock
+drwxrwxr-x  9 root syslog 4.0K Nov 30 13:20 log
+drwxrwsr-x  2 root mail   4.0K Aug 27 10:10 mail
+drwxr-xr-x  2 root root   4.0K Aug 27 10:10 opt
+lrwxrwxrwx  1 root root      4 Aug 27 10:10 run -> /run
+drwxr-xr-x  2 root root   4.0K Jul  7 04:06 snap
+drwxr-xr-x  4 root root   4.0K Aug 27 10:11 spool
+drwxrwxrwt  6 root root   4.0K Nov 30 14:53 tmp
+------------------------------------------------------------
+
+=== /home ===
+/home contiene un subdirectorio por usuario con sus archivos personales.
+total 4
+drwxr-x--- 6 lenovo lenovo 4096 Nov 30 14:41 lenovo
+------------------------------------------------------------
+
+=== /bin ===
+/bin contiene programas esenciales disponibles para todo usuario.
+lrwxrwxrwx 1 root root 7 Apr 20  2026 /bin -> usr/bin
+------------------------------------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se vacian al reiniciar.
+total 0
+drwx------ 2 root root 40 Nov 30 13:20 snap-private-tmp
+drwx------ 3 root root 60 Nov 30 13:20 systemd-private-b4fb49bf1b8f41dfbd602376a9fb9c59-chrony.service-0tOjmq
+drwx------ 3 root root 60 Nov 30 13:21 systemd-private-b4fb49bf1b8f41dfbd602376a9fb9c59-polkit.service-LnBdIH
+drwx------ 3 root root 60 Nov 30 13:20 systemd-private-b4fb49bf1b8f41dfbd602376a9fb9c59-systemd-logind.service-LRo39C
+drwx------ 3 root root 60 Nov 30 14:53 systemd-private-b4fb49bf1b8f41dfbd602376a9fb9c59-wsl-pro.service-EGO4UY
+------------------------------------------------------------
+
+=== /proc ===
+/proc es un sistema virtual: el kernel genera su contenido al leerlo.
+total 0
+dr-xr-xr-x  9 root            root                          0 Nov 30 13:20 1
+dr-xr-xr-x  9 root            root                          0 Nov 30 13:20 109
+dr-xr-xr-x  9 root            root                          0 Nov 30 13:20 110
+dr-xr-xr-x  9 messagebus      messagebus                    0 Nov 30 13:26 117
+dr-xr-xr-x  9 root            root                          0 Nov 30 13:20 144
+dr-xr-xr-x  9 root            root                          0 Nov 30 13:25 148
+dr-xr-xr-x  9 root            root                          0 Nov 30 14:53 1538
+dr-xr-xr-x  9 lenovo          lenovo                        0 Nov 30 14:57 1676
+dr-xr-xr-x  9 lenovo          lenovo                        0 Nov 30 14:57 1686
+dr-xr-xr-x  9 lenovo          lenovo                        0 Nov 30 14:57 1687
+dr-xr-xr-x  9 syslog          syslog                        0 Nov 30 14:56 177
+dr-xr-xr-x  9 root            root                          0 Nov 30 14:56 190
+dr-xr-xr-x  9 root            root                          0 Nov 30 14:56 2
+dr-xr-xr-x  9 _chrony         _chrony                       0 Nov 30 14:56 209
+dr-xr-xr-x  9 _chrony         _chrony                       0 Nov 30 14:56 211
+dr-xr-xr-x  9 root            root                          0 Nov 30 13:20 252
+dr-xr-xr-x  9 root            root                          0 Nov 30 14:56 3
+dr-xr-xr-x  9 root            root                          0 Nov 30 14:56 308
+dr-xr-xr-x  9 root            root                          0 Nov 30 14:56 309
+------------------------------------------------------------
+
+Exploracion completada.
