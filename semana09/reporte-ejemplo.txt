@@ -1,0 +1,31 @@
+=== Monitor de procesos ===
+Usuario: lenovo
+Fecha: Mon Nov 30 16:59:59 -04 2026
+
+=== Procesos del usuario ordenados por %CPU ===
+    PID STAT %CPU %MEM COMMAND
+    310 Ss    0.0  0.1 bash
+    357 Ss    0.0  0.3 systemd
+    385 Ss+   0.0  0.1 bash
+    359 S     0.0  0.1 (sd-pam)
+   6158 S+    0.0  0.0 monitor-proceso
+   6160 R+    0.0  0.1 ps
+   6161 S+    0.0  0.1 head
+
+=== Proceso de mayor consumo ===
+    310 bash             0.0
+
+=== Conteo por estado ===
+      5 R
+      5 S
+
+=== Proceso de prueba ===
+Proceso de prueba lanzado con PID=6171
+    PID STAT CMD
+   6171 S+   sleep 60
+[1]+  6171 Running                    sleep 60 &
+
+=== Terminacion en dos etapas ===
+Termino correctamente con SIGTERM
+
+Monitoreo completado.
