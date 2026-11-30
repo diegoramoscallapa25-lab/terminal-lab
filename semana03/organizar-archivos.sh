@@ -22,11 +22,11 @@ echo -n "Archivos generados: "
 ls -1 trabajo | wc -l
 
 # Clasificacion: el shell expande *.ext antes de ejecutar mv
-mv trabajo/*.sh organized/scripts/
-mv trabajo/*.txt organized/documentos/
-mv trabajo/*.md organized/documentos/
-mv trabajo/*.jpg organized/imagenes/
-mv trabajo/*.log organized/registros/
+mv -f trabajo/*.sh organized/scripts/
+mv -f trabajo/*.txt organized/documentos/
+mv -f trabajo/*.md organized/documentos/
+mv -f trabajo/*.jpg organized/imagenes/
+mv -f trabajo/*.log organized/registros/
 
 # Permisos por categoria
 chmod 755 organized/scripts/*.sh
